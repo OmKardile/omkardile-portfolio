@@ -3,6 +3,12 @@
 All notable changes to the Omkar Kardile portfolio are documented here.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [1.6.3] — 2026-11-13
+
+### Changed
+
+- **The /for pages got their refinement pass**, from a rendered-page audit at desktop and 375px. Five fixes: (1) the title block stops cramming the specimen disclosure, the role and the format into one run-on paragraph — H1, then the role on its own line, then the format line, with the specimen disclosure set apart in small muted text; (2) the three proofs render as cards — border, the stack as chips instead of a dash-joined line, the verified-scan line in its own mono row, and a links row per card so a reader can open the live products (the management app, the café, the client demo) rather than only the repos; (3) the notes hang properly — a two-column grid puts the body under the title, not under the number, on every width; (4) the honesty footer stops being a four-line wall — three scannable mono rows; (5) the header labels wrap cleanly on narrow screens instead of colliding mid-phrase. The resume link follows the [1.6.2] Drive-file call and reads it from `site.ts`'s socials — the same field every other Resume button uses — so it can't drift. `scripts/capture-for-pages.py` captures both pages at both widths as audit evidence, and the 10-check verifier holds every exact phrase (SPECIMEN · NOT AN APPLICATION, CLAIMS NOTHING, the manifest line, the Drive link, noindex) through the restyle.
+
 ## [1.6.2] — 2026-11-24
 
 ### Changed
